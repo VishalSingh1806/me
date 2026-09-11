@@ -235,10 +235,10 @@ const exploreItems = [
     description: "Turn a stack of business cards into a clean, exportable contact list.",
   },
   {
-    href: "/ocr-epr/",
-    category: "Document OCR",
-    name: "OCR for EPR",
-    description: "Extract data from shipment documents automatically.",
+    href: "/mrf-platform/",
+    category: "Recycling Operations",
+    name: "MRF Platform",
+    description: "Replace manual sheets at the MRF with a fully digital workflow.",
   },
 ];
 

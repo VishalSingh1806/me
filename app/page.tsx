@@ -6,6 +6,7 @@ import {
   MapPin,
   MessageCircle,
   Package,
+  Recycle,
   Sparkles,
   UserCircle,
   Wallet
@@ -25,6 +26,7 @@ const quickLinks = [
   { href: "/ocr-bizcard/", label: "Biz Card OCR", icon: UserCircle },
   { href: "/drive-automation/", label: "Drive Automation", icon: FolderSync },
   { href: "/expense-management/", label: "Expense Management", icon: Wallet },
+  { href: "/mrf-platform/", label: "MRF Platform", icon: Recycle },
 ];
 
 const categories = [
@@ -79,7 +81,7 @@ const categories = [
     kicker: "Movement layer",
     description:
       "Coordinate recycling workflows, routing, and workspace administration without hopping between trackers.",
-    metric: "3 workflows",
+    metric: "4 workflows",
     tools: [
       {
         href: "/climaone-v2/",
@@ -112,6 +114,14 @@ const categories = [
         description:
           "Raise reimbursements and advances, route them through approval, and track every payment end to end.",
         icon: Wallet,
+      },
+      {
+        href: "/mrf-platform/",
+        category: "Recycling Operations",
+        name: "MRF Platform",
+        description:
+          "Replace manual sheets at the MRF - inward, segregation, baling, inventory, dispatch, and reconciliation in one system.",
+        icon: Recycle,
       },
     ],
   },

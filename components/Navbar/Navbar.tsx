@@ -16,6 +16,7 @@ const toolLinks = [
   { href: "/chatbot/", label: "EPR Chatbot" },
   { href: "/drive-automation/", label: "Drive Automation" },
   { href: "/expense-management/", label: "Expense Management" },
+  { href: "/mrf-platform/", label: "MRF Platform" },
 ];
 
 export function Navbar() {
