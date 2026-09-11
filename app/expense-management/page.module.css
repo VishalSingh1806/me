@@ -1,0 +1,489 @@
+.heroSection,
+.rolesSection,
+.extractSection,
+.stepsSection,
+.mediaSection,
+.notesSection {
+  width: min(1280px, 100%);
+  max-width: 1280px;
+  margin: 0 auto;
+  padding-left: 48px;
+  padding-right: 48px;
+  box-sizing: border-box;
+}
+
+.heroSection {
+  padding-top: 80px;
+  padding-bottom: 72px;
+  border-bottom: 1px solid var(--color-border);
+  display: grid;
+  gap: 48px;
+}
+
+.heroText,
+.sectionHead {
+  display: grid;
+  gap: 16px;
+}
+
+.eyebrow,
+.sectionEyebrow,
+.subtext,
+.accessNote {
+  margin: 0;
+}
+
+.eyebrow,
+.sectionEyebrow {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+.title span {
+  color: var(--color-primary);
+}
+
+.primaryButton {
+  width: fit-content;
+  min-height: 44px;
+  padding: 13px 26px;
+  border-radius: var(--radius-btn);
+  background: var(--color-primary);
+  color: #ffffff;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  transition: background 0.15s ease;
+}
+
+.primaryButton:hover {
+  background: var(--color-primary-dark);
+}
+
+.accessNote {
+  font-size: 13px;
+  color: var(--color-text-body);
+}
+
+.browserFrame {
+  width: min(100%, 420px);
+  border: 1px solid #e8e8e8;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--color-surface);
+}
+
+.browserTop {
+  height: 40px;
+  padding: 0 14px;
+  border-bottom: 1px solid var(--color-border);
+  background: #f4f4f2;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.red { background: #ff6b6b; }
+.yellow { background: #ffd93d; }
+.green { background: #6bcb77; }
+
+.browserBody {
+  padding: 20px;
+  display: grid;
+  gap: 20px;
+}
+
+.requestVisual {
+  min-height: 120px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #183d32 0%, #1d9e75 100%);
+  padding: 22px;
+  display: grid;
+  align-content: center;
+  gap: 10px;
+}
+
+.requestBadge {
+  width: fit-content;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.requestAmount,
+.requestLineShort {
+  display: block;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.requestAmount { width: 160px; height: 16px; }
+.requestLineShort { width: 110px; height: 10px; }
+
+.statusTrack {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  border: 1px solid #e6eee9;
+  border-radius: 10px;
+  padding: 18px 14px;
+  background: #f7faf8;
+}
+
+.statusStep {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  flex: 1;
+}
+
+.statusDot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #d7e4dc;
+}
+
+.statusDotDone {
+  background: var(--color-primary);
+}
+
+.statusLabel {
+  font-size: 11px;
+  color: var(--color-text-body);
+  text-align: center;
+}
+
+/* Full-bleed section backgrounds */
+.rolesSection,
+.notesSection {
+  padding-top: 72px;
+  padding-bottom: 72px;
+  border-bottom: 1px solid var(--color-border);
+  position: relative;
+  background: var(--color-surface-warm);
+}
+
+.rolesSection::before,
+.notesSection::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  right: 50%;
+  bottom: 0;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  background: var(--color-surface-warm);
+  z-index: -1;
+}
+
+.extractSection,
+.stepsSection,
+.mediaSection {
+  padding-top: 72px;
+  padding-bottom: 72px;
+  border-bottom: 1px solid var(--color-border);
+  background: #ffffff;
+  position: relative;
+}
+
+.extractSection::before,
+.stepsSection::before,
+.mediaSection::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 50%; right: 50%; bottom: 0;
+  margin-left: -50vw; margin-right: -50vw;
+  background: #ffffff;
+  z-index: -1;
+}
+
+.rolesGrid {
+  display: grid;
+  gap: 0;
+  border: 3px solid var(--color-border-strong);
+}
+
+.rolesGrid > * {
+  border-right: 3px solid var(--color-border-strong);
+  border-bottom: 3px solid var(--color-border-strong);
+  padding: 40px;
+}
+
+.grid4,
+.grid3,
+.notesGrid {
+  margin-top: 32px;
+  display: grid;
+  gap: 16px;
+}
+
+.fieldTile,
+.noteTile {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.fieldHead {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--color-primary);
+  margin-bottom: 12px;
+}
+
+.fieldTitle,
+.fieldDescription,
+.noteTile h3,
+.noteTile p {
+  margin: 0;
+}
+
+.fieldTitle {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--color-text-heading);
+}
+
+.fieldDescription {
+  font-size: 15px;
+  color: var(--color-text-body);
+  line-height: 1.6;
+}
+
+.noteTile h3 {
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+.noteTile p {
+  font-size: 15px;
+  color: var(--color-text-body);
+  line-height: 1.6;
+}
+
+.subtext {
+  font-size: 17px;
+  color: var(--color-text-body);
+  line-height: 1.7;
+  max-width: 820px;
+  margin-top: 4px;
+}
+
+.roleTabs {
+  margin-top: 28px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.roleTab {
+  padding: 10px 20px;
+  border-radius: 999px;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text-body);
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+.roleTab:hover {
+  border-color: var(--color-primary);
+}
+
+.roleTabActive {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #ffffff;
+}
+
+.stepsList {
+  margin-top: 32px;
+  border-top: 1px solid var(--color-border);
+}
+
+.step {
+  display: grid;
+  grid-template-columns: 64px 1fr;
+  gap: 24px;
+  padding: 32px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.stepText {
+  display: grid;
+  gap: 8px;
+  align-content: start;
+}
+
+.stepNumber {
+  font-size: 32px;
+  line-height: 1;
+  font-weight: 700;
+  color: rgba(0, 0, 0, 0.12);
+  letter-spacing: -1px;
+  margin: 0;
+}
+
+.stepTitle {
+  font-size: 20px;
+  margin: 0;
+}
+
+.stepDescription {
+  font-size: 16px;
+  color: var(--color-text-body);
+  line-height: 1.7;
+  margin: 0;
+}
+
+.mediaGrid {
+  margin-top: 28px;
+  display: grid;
+  gap: 24px;
+}
+
+.videoWrapper {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+  background: #000;
+}
+
+.videoFrame {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.manualList {
+  display: grid;
+  gap: 12px;
+  align-content: start;
+}
+
+.manualCard {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px 18px;
+  border-radius: 12px;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface-warm);
+  text-decoration: none;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.manualCard:hover {
+  border-color: var(--color-primary);
+  transform: translateY(-2px);
+}
+
+.manualIcon {
+  color: var(--color-primary);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.manualTitle {
+  margin: 0 0 4px;
+  font-size: 15px;
+  color: var(--color-text-heading);
+}
+
+.manualDescription {
+  margin: 0;
+  font-size: 13px;
+  color: var(--color-text-body);
+  line-height: 1.5;
+}
+
+@media (min-width: 900px) {
+  .heroSection {
+    grid-template-columns: 1fr 420px;
+  }
+
+  .rolesGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .rolesGrid > *:nth-child(2n) {
+    border-right: 0;
+  }
+
+  .rolesGrid > *:nth-last-child(-n+2) {
+    border-bottom: 0;
+  }
+
+  .grid4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .grid3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .notesGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mediaGrid {
+    grid-template-columns: 5fr 2fr;
+    align-items: start;
+  }
+}
+
+@media (max-width: 767px) {
+  .heroSection,
+  .rolesSection,
+  .extractSection,
+  .stepsSection,
+  .mediaSection,
+  .notesSection {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .rolesGrid > * {
+    padding: 24px;
+  }
+
+  .heroSection { padding-top: 44px; padding-bottom: 40px; }
+  .extractSection,
+  .stepsSection,
+  .mediaSection { padding-top: 44px; padding-bottom: 44px; }
+  .rolesSection,
+  .notesSection { padding-top: 44px; padding-bottom: 44px; }
+
+  .step { padding: 24px 0; gap: 16px; grid-template-columns: 40px 1fr; }
+  .stepNumber { font-size: 24px; }
+  .grid4 { grid-template-columns: repeat(2, 1fr); }
+}

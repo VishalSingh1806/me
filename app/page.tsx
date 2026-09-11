@@ -7,7 +7,8 @@ import {
   MessageCircle,
   Package,
   Sparkles,
-  UserCircle
+  UserCircle,
+  Wallet
 } from "lucide-react";
 import Link from "next/link";
 
@@ -23,6 +24,7 @@ const quickLinks = [
   { href: "/route-optimizer/", label: "Route Optimizer", icon: MapPin },
   { href: "/ocr-bizcard/", label: "Biz Card OCR", icon: UserCircle },
   { href: "/drive-automation/", label: "Drive Automation", icon: FolderSync },
+  { href: "/expense-management/", label: "Expense Management", icon: Wallet },
 ];
 
 const categories = [
@@ -102,6 +104,14 @@ const categories = [
         description:
           "Audit Drive access, transfer file and folder ownership in bulk, and replace shared permissions across the org.",
         icon: FolderSync,
+      },
+      {
+        href: "/expense-management/",
+        category: "Accounts & Operations",
+        name: "Expense Management",
+        description:
+          "Raise reimbursements and advances, route them through approval, and track every payment end to end.",
+        icon: Wallet,
       },
     ],
   },

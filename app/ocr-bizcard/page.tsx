@@ -142,10 +142,10 @@ const exploreItems = [
     description: "Extract data from shipment documents automatically.",
   },
   {
-    href: "/chatbot/",
-    category: "AI Assistant",
-    name: "EPR Chatbot",
-    description: "Get instant answers on EPR compliance questions.",
+    href: "/expense-management/",
+    category: "Accounts & Operations",
+    name: "Expense Management",
+    description: "Raise, approve, and track reimbursements and advances end to end.",
   },
 ];
 

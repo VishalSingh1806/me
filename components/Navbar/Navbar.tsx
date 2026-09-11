@@ -15,6 +15,7 @@ const toolLinks = [
   { href: "/route-optimizer/", label: "Route Optimizer" },
   { href: "/chatbot/", label: "EPR Chatbot" },
   { href: "/drive-automation/", label: "Drive Automation" },
+  { href: "/expense-management/", label: "Expense Management" },
 ];
 
 export function Navbar() {
