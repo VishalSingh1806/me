@@ -130,31 +130,53 @@
 .quickBar {
   border-bottom: 1px solid rgba(1, 41, 138, 0.12);
   background: #ffffff;
-  overflow-x: auto;
-  scrollbar-width: none;
-}
-
-.quickBar::-webkit-scrollbar {
-  display: none;
 }
 
 .quickInner {
   width: min(1280px, calc(100% - 96px));
-  min-height: 74px;
   margin: 0 auto;
+  padding: 16px 0;
   display: flex;
   align-items: center;
-  gap: 10px;
+  justify-content: center;
 }
 
-.quickTitle {
-  margin-right: 8px;
-  color: var(--color-primary);
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
-  white-space: nowrap;
+.quickItems {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+.quickRow {
+  display: flex;
+  align-items: center;
+  gap: 10px 16px;
+}
+
+@media (min-width: 768px) {
+  .quickItems {
+    width: auto;
+  }
+
+  .quickRow {
+    flex-wrap: nowrap;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 767px) {
+  .quickRow {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding: 0 16px;
+    margin: 0 -16px;
+  }
+
+  .quickRow::-webkit-scrollbar {
+    display: none;
+  }
 }
 
 .quickItem {
@@ -468,8 +490,7 @@
 
   .quickInner {
     width: 100%;
-    min-height: 66px;
-    padding: 0 16px;
+    padding: 14px 16px;
   }
 
   .toolsWrap {

@@ -156,15 +156,26 @@ export default function HomePage() {
 
       <nav className={styles.quickBar} aria-label="Quick access">
         <div className={styles.quickInner}>
-          <span className={styles.quickTitle}>Jump in</span>
-          {quickLinks.map(({ href, label, icon: Icon }, index) => (
-            <Link key={href} href={href} className={styles.quickItem}>
-              <span className={styles.quickIcon} data-tone={index % 4}>
-                <Icon size={16} />
-              </span>
-              <span className={styles.quickLabel}>{label}</span>
-            </Link>
-          ))}
+          <div className={styles.quickItems}>
+            {[
+              quickLinks.slice(0, Math.ceil(quickLinks.length / 2)),
+              quickLinks.slice(Math.ceil(quickLinks.length / 2)),
+            ].map((row, rowIndex) => (
+              <div key={rowIndex} className={styles.quickRow}>
+                {row.map(({ href, label, icon: Icon }, index) => (
+                  <Link key={href} href={href} className={styles.quickItem}>
+                    <span
+                      className={styles.quickIcon}
+                      data-tone={(rowIndex * row.length + index) % 4}
+                    >
+                      <Icon size={16} />
+                    </span>
+                    <span className={styles.quickLabel}>{label}</span>
+                  </Link>
+                ))}
+              </div>
+            ))}
+          </div>
         </div>
       </nav>
 
