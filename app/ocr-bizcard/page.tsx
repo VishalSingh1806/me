@@ -2,6 +2,7 @@ import {
   Briefcase,
   Building2,
   FileCheck,
+  FileText,
   Handshake,
   Mail,
   MapPin,
@@ -270,6 +271,50 @@ export default function OcrBizCardPage() {
               </div>
             </article>
           ))}
+        </div>
+      </section>
+
+      <section className={styles.mediaSection}>
+        <div className={styles.sectionHead}>
+          <p className={styles.sectionEyebrow}>Learn more</p>
+          <h2>Watch the walkthrough or read the manual</h2>
+        </div>
+        <div className={styles.mediaGrid}>
+          <div className={styles.videoWrapper}>
+            <iframe
+              className={styles.videoFrame}
+              src="https://drive.google.com/file/d/1FVNtK0o3WhI9xvs1CaruRDwcjGkk-oJV/preview"
+              allow="autoplay"
+              allowFullScreen
+              title="OCR Business Card - video walkthrough"
+            />
+          </div>
+          <a
+            className={styles.manualCard}
+            href="https://docs.google.com/document/d/1mxd3_JH4EFVLK2SgjewnQoYHiYHWWrTB9j28Lqp3wCc/edit?usp=sharing"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <div className={styles.manualPreview}>
+              <iframe
+                className={styles.manualPreviewFrame}
+                src="https://docs.google.com/document/d/1mxd3_JH4EFVLK2SgjewnQoYHiYHWWrTB9j28Lqp3wCc/preview"
+                title="User manual preview"
+                tabIndex={-1}
+              />
+              <span className={styles.manualPreviewOverlay} />
+            </div>
+            <div className={styles.manualBody}>
+              <div className={styles.manualHead}>
+                <FileText size={20} className={styles.manualIcon} />
+                <h3 className={styles.manualTitle}>User manual</h3>
+              </div>
+              <p className={styles.manualDescription}>
+                Step-by-step written guide covering setup, uploads, corrections, and export.
+              </p>
+              <span className={styles.manualLink}>Open user manual &rarr;</span>
+            </div>
+          </a>
         </div>
       </section>
 

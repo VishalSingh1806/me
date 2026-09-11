@@ -2,6 +2,7 @@
 .rolesSection,
 .extractSection,
 .stepsSection,
+.mediaSection,
 .notesSection {
   width: min(1280px, 100%);
   max-width: 1280px;
@@ -206,7 +207,8 @@
 }
 
 .extractSection,
-.stepsSection {
+.stepsSection,
+.mediaSection {
   padding-top: 72px;
   padding-bottom: 72px;
   border-bottom: 1px solid var(--color-border);
@@ -215,13 +217,121 @@
 }
 
 .extractSection::before,
-.stepsSection::before {
+.stepsSection::before,
+.mediaSection::before {
   content: '';
   position: absolute;
   top: 0; left: 50%; right: 50%; bottom: 0;
   margin-left: -50vw; margin-right: -50vw;
   background: #ffffff;
   z-index: -1;
+}
+
+.mediaGrid {
+  margin-top: 28px;
+  display: grid;
+  gap: 24px;
+}
+
+.videoWrapper {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+  background: #000;
+}
+
+.videoFrame {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.manualCard {
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  text-decoration: none;
+  overflow: hidden;
+  transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.manualCard:hover {
+  border-color: var(--color-primary);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+}
+
+.manualPreview {
+  position: relative;
+  flex: 1;
+  min-height: 260px;
+  background: #f4f4f2;
+  border-bottom: 1px solid var(--color-border);
+  overflow: hidden;
+}
+
+.manualPreviewFrame {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 250%;
+  height: 250%;
+  border: 0;
+  transform: scale(0.4);
+  transform-origin: top left;
+  pointer-events: none;
+}
+
+.manualPreviewOverlay {
+  position: absolute;
+  inset: 0;
+}
+
+.manualBody {
+  display: grid;
+  gap: 8px;
+  padding: 20px 22px 22px;
+}
+
+.manualHead {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-primary);
+}
+
+.manualIcon {
+  color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.manualTitle {
+  margin: 0;
+  font-size: 18px;
+  color: var(--color-text-heading);
+}
+
+.manualDescription {
+  margin: 0;
+  font-size: 14px;
+  color: var(--color-text-body);
+  line-height: 1.6;
+}
+
+.manualLink {
+  margin-top: 4px;
+  font-weight: 600;
+  color: var(--color-primary);
+  font-size: 14px;
 }
 
 .rolesGrid {
@@ -381,6 +491,11 @@
   .notesGrid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
+  .mediaGrid {
+    grid-template-columns: 5fr 2fr;
+    align-items: stretch;
+  }
 }
 
 @media (max-width: 767px) {
@@ -388,6 +503,7 @@
   .rolesSection,
   .extractSection,
   .stepsSection,
+  .mediaSection,
   .notesSection {
     padding-left: 16px;
     padding-right: 16px;
@@ -399,7 +515,8 @@
 
   .heroSection { padding-top: 44px; padding-bottom: 40px; }
   .extractSection,
-  .stepsSection { padding-top: 44px; padding-bottom: 44px; }
+  .stepsSection,
+  .mediaSection { padding-top: 44px; padding-bottom: 44px; }
   .rolesSection,
   .notesSection { padding-top: 44px; padding-bottom: 44px; }
 
